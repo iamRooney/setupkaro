@@ -1,0 +1,82 @@
+{
+  "slug": "python-django",
+  "name": "Python Django",
+  "description": "Django 5.2 with Django REST Framework, PostgreSQL, pytest, and Ruff",
+  "targetKeyword": "Django starter template Django REST Framework PostgreSQL pytest Ruff",
+  "metaTitle": "Django Starter - DRF, PostgreSQL, pytest & Ruff | setupkaro",
+  "metaDescription": "Generate a Django 5.2 project with Django REST Framework, modular settings, SQLite development, PostgreSQL production, API documentation, pytest, Ruff, and a ready-to-use README.",
+  "h1": "Django Starter with DRF, PostgreSQL, pytest & Ruff",
+  "includes": [
+    "Django 5.2 LTS with a modular project structure",
+    "Django REST Framework for REST API development",
+    "django-filter for API filtering",
+    "SQLite database for local development",
+    "PostgreSQL database configuration for production",
+    "Environment variable management with python-dotenv",
+    "drf-spectacular for OpenAPI schema and Swagger UI",
+    "WhiteNoise for static file serving",
+    "Gunicorn (WSGI) and Uvicorn (ASGI) production servers",
+    "pytest, pytest-django, pytest-cov, and factory-boy for testing",
+    "Ruff for linting and code formatting",
+    "Health-check endpoint and Django admin",
+    "Development, base, and production settings modules",
+    "Generated README with setup and deployment instructions"
+  ],
+  "command": "npx setupkaro init my-project --template python-django",
+  "folderStructure": [
+    "apps/",
+    "  core/",
+    "    migrations/",
+    "    admin.py",
+    "    apps.py",
+    "    models.py",
+    "    tests.py",
+    "    views.py",
+    "config/",
+    "  settings/",
+    "    base.py",
+    "    development.py",
+    "    production.py",
+    "  asgi.py",
+    "  urls.py",
+    "  wsgi.py",
+    "static/",
+    "  css/",
+    "templates/",
+    "tests/",
+    "  test_health.py",
+    ".env.example",
+    ".gitignore",
+    "manage.py",
+    "pyproject.toml",
+    "requirements.txt",
+    "requirements-dev.txt",
+    "README.md"
+  ],
+  "faq": [
+    {
+      "q": "Which Django version does this template use?",
+      "a": "The template uses Django 5.2 LTS."
+    },
+    {
+      "q": "Does it include Django REST Framework?",
+      "a": "Yes. Django REST Framework is configured for REST API development, along with django-filter and drf-spectacular."
+    },
+    {
+      "q": "Which databases are supported?",
+      "a": "SQLite is configured for local development, while PostgreSQL is configured for production."
+    },
+    {
+      "q": "Does it include API documentation?",
+      "a": "Yes. drf-spectacular provides an OpenAPI schema at `/api/schema/` and Swagger UI at `/api/docs/`."
+    },
+    {
+      "q": "Does it include tests and code quality tools?",
+      "a": "Yes. It includes pytest, pytest-django, pytest-cov, factory-boy, and Ruff."
+    },
+    {
+      "q": "Does it include authentication and business-specific APIs?",
+      "a": "Django's built-in authentication and admin are available. The template provides a health-check endpoint, but application-specific authentication APIs and business logic must be added after generation."
+    }
+  ]
+}

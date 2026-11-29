@@ -29,6 +29,11 @@ export const templates: Template[] = [
     description: 'FastAPI with SQLAlchemy, pytest, Docker, and GitHub Actions',
   },
   {
+    id: 'python-django',
+    name: 'Python Django',
+    description: 'Django 5.2 with Django REST Framework, PostgreSQL, pytest, and Ruff',
+  },
+  {
     id: 'go-microservice',
     name: 'Go Microservice',
     description: 'Go with Gin, gRPC, Wire DI, testing, and Docker',

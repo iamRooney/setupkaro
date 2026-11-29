@@ -1,0 +1,22 @@
+# Django Framework
+Django>=5.2,<5.3
+
+# REST API
+djangorestframework>=3.17,<4.0
+django-filter>=25.0
+
+# API Documentation
+drf-spectacular>=0.29
+
+# Environment Configuration
+python-dotenv>=1.0
+
+# PostgreSQL Database
+psycopg[binary]>=3.2
+
+# Static Files
+whitenoise>=6.0
+
+# Production Servers
+gunicorn>=23.0
+uvicorn[standard]>=0.30
