@@ -23,6 +23,7 @@ import typescriptDetail from '@/content/templates/typescript.json';
 import reactTsDetail from '@/content/templates/react-ts.json';
 import nextjsDetail from '@/content/templates/nextjs.json';
 import pythonFastapiDetail from '@/content/templates/python-fastapi.json';
+import pythonDjangoDetail from '@/content/templates/python-django.json';
 import goMicroserviceDetail from '@/content/templates/go-microservice.json';
 import rustCliDetail from '@/content/templates/rust-cli.json';
 import javaSpringDetail from '@/content/templates/java-spring.json';
@@ -35,6 +36,7 @@ const detailMap: Record<string, TemplateDetail> = {
   'react-ts': reactTsDetail as TemplateDetail,
   'nextjs': nextjsDetail as TemplateDetail,
   'python-fastapi': pythonFastapiDetail as TemplateDetail,
+  'python-django': pythonDjangoDetail as TemplateDetail,
   'go-microservice': goMicroserviceDetail as TemplateDetail,
   'rust-cli': rustCliDetail as TemplateDetail,
   'java-spring': javaSpringDetail as TemplateDetail,
