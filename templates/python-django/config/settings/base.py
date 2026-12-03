@@ -31,7 +31,6 @@ INSTALLED_APPS = [
     "django_filters",
     "drf_spectacular",
     # Local applications
-    "apps.accounts.apps.AccountsConfig",
     "apps.core.apps.CoreConfig",
 
 ]
